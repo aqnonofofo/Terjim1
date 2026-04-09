@@ -1,0 +1,40 @@
+{
+  "expo": {
+    "name": "ترجم",
+    "slug": "terjim-manga",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "backgroundColor": "#16213e",
+      "resizeMode": "contain"
+    },
+    "android": {
+      "package": "com.terjim.manga",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "backgroundColor": "#16213e"
+      },
+      "permissions": [
+        "READ_EXTERNAL_STORAGE",
+        "WRITE_EXTERNAL_STORAGE",
+        "READ_MEDIA_IMAGES"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "نحتاج الوصول لصورك لترجمة صفحات المانغا"
+        }
+      ],
+      [
+        "expo-media-library",
+        {
+          "photosPermission": "السماح بحفظ صور المانغا المترجمة",
+          "savePhotosPermission": "السماح بحفظ ملف PDF المترجم"
+        }
+      ]
+    ]
+  }
+}
